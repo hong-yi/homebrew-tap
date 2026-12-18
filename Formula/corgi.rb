@@ -8,8 +8,8 @@ class Corgi < Formula
   homepage "https://github.com/hong-yi/corgi"
   # The Apple Silicon build by default (brew reads the version from its name); Linux overrides it
   # below. Every OS and CPU must have a URL, even the Intel Mac that depends_on then refuses.
-  url "https://github.com/hong-yi/corgi/releases/download/v0.2.1/corgi-0.2.1-aarch64-apple-darwin.tar.gz"
-  sha256 "193318f847e4db6808e04895ab9c77390004e0225b42da807fa2874229944e69"
+  url "https://github.com/hong-yi/corgi/releases/download/v0.2.2/corgi-0.2.2-aarch64-apple-darwin.tar.gz"
+  sha256 "75a22f5eda3dfdf4d6456d0fc342f80e82d56a61bfdb6fe0013d4639c6ecec1f"
   license "MIT"
 
   on_macos do
@@ -19,12 +19,12 @@ class Corgi < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/hong-yi/corgi/releases/download/v0.2.1/corgi-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0667f371fc2e890923fb2339f43cfc83bb81ab2278edabbdd980c05c36f99d17"
+      url "https://github.com/hong-yi/corgi/releases/download/v0.2.2/corgi-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9093e87d54b12163ec36d2dfa56b7f885f2f0503206d8648bfe4c58f76ae42cc"
     end
     on_arm do
-      url "https://github.com/hong-yi/corgi/releases/download/v0.2.1/corgi-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "92d16b220929cfa80c873552b1512c9b386a4de258de8289335e73ac168d7f7d"
+      url "https://github.com/hong-yi/corgi/releases/download/v0.2.2/corgi-0.2.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fe5b44012dddfbcd30430b489ecdc90a591053aeaf15b568de0bfcef0e2f3b7e"
     end
   end
 
